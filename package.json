@@ -1,0 +1,11 @@
+{
+  "name": "isro-disaster-ai",
+  "version": "1.0.0",
+  "description": "ISRO DMSP-aligned Agentic AI Disaster Assessment & Emergency Response System",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/pipeline.test.js"
+  },
+  "keywords": ["ISRO", "DMSP", "Agentic-AI", "Disaster-Management", "Georeferencing"],
+  "license": "MIT"
+}
